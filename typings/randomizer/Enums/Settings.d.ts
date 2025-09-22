@@ -927,6 +927,7 @@ export enum SettingsStringEnum {
     trap_weight_rockfall = 288,
     trap_weight_disabletag = 289,
     random_starting_region_new = 290,
+    avoid_hints_for_items_in_shops = 291,
 }
 
 export enum SettingsStringDataType {
@@ -1267,6 +1268,7 @@ export const SettingsStringTypeMap = {
     SettingsStringEnum.k_rool_vanilla_requirement: SettingsStringDataType.bool,
     SettingsStringEnum.disable_hard_minigames: SettingsStringDataType.bool,
     SettingsStringEnum.serious_hints: SettingsStringDataType.bool,
+    SettingsStringEnum.avoid_hints_for_items_in_shops: SettingsStringDataType.bool,
     SettingsStringEnum.cannons_require_blast: SettingsStringDataType.bool,
     SettingsStringEnum.chaos_blockers: SettingsStringDataType.bool,
     SettingsStringEnum.mermaid_gb_pearls: SettingsStringDataType.u8,
